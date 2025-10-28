@@ -1,0 +1,35 @@
+body {
+    background: rgb(253, 202, 202);
+    font-family: sans-serif;
+    width: 650px;
+    margin-top: 20px;
+    margin-left: 100px;
+    margin-right: 100px;
+   
+}
+
+.item{
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.b1 , .b2 , .b3 {
+    border-radius: 30px;
+    padding: 10px;
+    color: white;
+    cursor: pointer;
+    border: 0px;
+}
+
+.b1{
+    background-color: rgb(40, 155, 40);
+}
+.b2{
+    background-color: orange;
+    color: black;
+}
+.b3{
+    background-color: blueviolet;
+}
